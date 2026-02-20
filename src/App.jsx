@@ -45,11 +45,11 @@ function App() {
     }, 1500);
   };
 
-  // Mock generator for the demonstration
+  // Search in our new wisdom base from the book
   const generateMarcusResponse = (userInput) => {
     const input = userInput.toLowerCase();
 
-    // Search in our new wisdom base from the book
+    // Look for matches across all categories
     for (const category of wisdomData) {
       if (category.keywords.some(k => input.includes(k))) {
         const passage = category.passages[Math.floor(Math.random() * category.passages.length)];
@@ -63,7 +63,9 @@ function App() {
       "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
       "Waste no more time arguing about what a good man should be. Be one.",
       "If it is not right, do not do it; if it is not true, do not say it.",
-      "Receive wealth or prosperity without arrogance; and be ready to let it go."
+      "Receive wealth or prosperity without arrogance; and be ready to let it go.",
+      "Look inward. Don’t let the true nature or value of anything elude you.",
+      "Everything that happens is for the good of the world. That would be enough right there."
     ];
     return defaultResponses[Math.floor(Math.random() * defaultResponses.length)];
   };

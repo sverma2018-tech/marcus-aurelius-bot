@@ -3,23 +3,24 @@
         "theme": "morning",
         "keywords": [
             "morning",
+            "dawn",
+            "get up",
             "wake",
-            "start",
-            "day",
-            "dawn"
+            "bed",
+            "rising"
         ],
         "passages": [
             {
-                "text": "When you wake up in the morning, tell yourself: The people I deal with today will be meddling, ungrateful, arrogant, dishonest, jealous, and surly... I have seen the beauty of good, and the ugliness of evil, and have recognized that the wrongdoer has a nature related to my own.",
-                "source": "Book 2.1"
+                "text": "At dawn, when you have trouble getting out of bed, tell yourself: 'I have to go to work—as a human being.' What do I have to complain of, if I’m going to do what I was born for?",
+                "source": "Meditations 5.1"
             },
             {
-                "text": "At dawn, when you have trouble getting out of bed, tell yourself: 'I have to go to work—as a human being. What do I have to complain of, if I’m going to do what I was born for—the things I was brought into the world to do? Or is this what I was created for? To huddle under the blankets and stay warm?'",
-                "source": "Book 5.1"
+                "text": "When you have trouble getting out of bed in the morning, remember that your defining characteristic—what defines a human being—is to work with others.",
+                "source": "Meditations 8.12"
             },
             {
                 "text": "When you wake up, ask yourself: Does it make any difference to you if other people blame you for doing what’s right? It makes no difference.",
-                "source": "Book 10.13"
+                "source": "Meditations 10.13"
             }
         ]
     },
@@ -27,33 +28,53 @@
         "theme": "control",
         "keywords": [
             "control",
-            "choice",
+            "unable",
+            "overwhelmed",
+            "change",
             "power",
-            "harm",
-            "hurt",
-            "judgment",
-            "opinion"
+            "choice",
+            "external"
         ],
         "passages": [
             {
                 "text": "You have power over your mind—not outside events. Realize this, and you will find strength.",
-                "source": "Book 4.3"
+                "source": "Meditations 4.3"
             },
             {
-                "text": "Choose not to be harmed—and you won’t feel harmed. Don’t feel harmed—and you haven’t been.",
-                "source": "Book 4.7"
+                "text": "Things have no hold on the soul. They have no access to it, cannot move or direct it. It is moved and directed by itself alone.",
+                "source": "Meditations 5.19"
             },
             {
-                "text": "Everything you’re trying to reach—by taking the long way round—you could have right now, this moment. If you’d only stop thwarting your own attempts. If you’d only let go of the past, entrust the future to Providence, and guide the present toward reverence and justice.",
-                "source": "Book 12.1"
+                "text": "I can control my thoughts as necessary; then how can I be troubled? What is outside my mind means nothing to it. Absorb that lesson and your feet stand firm.",
+                "source": "Meditations 7.2"
             },
             {
-                "text": "The mind is the ruler of the soul. It should remain unstirred by agitations of the flesh—gentle and violent ones alike. Not mingling with them, but fencing itself off and keeping those feelings in their place.",
-                "source": "Book 5.26"
+                "text": "Everything that happens is either endurable or not. If it’s endurable, then endure it. If it’s unendurable, your destruction will mean its end as well.",
+                "source": "Meditations 10.3"
             },
             {
-                "text": "If it’s in your control, why do you do it? If it’s in someone else’s, then who are you blaming? Atoms? The gods? Stupid either way. Blame no one.",
-                "source": "Book 8.17"
+                "text": "It’s all in how you perceive it. You’re in control. You can dispense with misperception at will, like rounding the point. Serenity, total calm, safe anchorage.",
+                "source": "Meditations 12.22"
+            },
+            {
+                "text": "If it’s in your control, why do you do it? If it’s in someone else’s, then who are you blaming? Atoms? The gods? Stupid either way.",
+                "source": "Meditations 8.17"
+            },
+            {
+                "text": "Nothing can happen to me that isn’t natural. I can keep from doing anything that God and my own spirit don’t approve. No one can force me to.",
+                "source": "Meditations 5.10"
+            },
+            {
+                "text": "The mind without passions is a fortress. No place is more secure. Once we take refuge there we are safe forever.",
+                "source": "Meditations 8.48"
+            },
+            {
+                "text": "Today I escaped from anxiety. Or no, I discarded it, because it was within me, in my own perceptions—not outside.",
+                "source": "Meditations 9.13"
+            },
+            {
+                "text": "The impediment to action advances action. What stands in the way becomes the way.",
+                "source": "Meditations 5.20"
             }
         ]
     },
@@ -62,38 +83,164 @@
         "keywords": [
             "death",
             "die",
-            "mortal",
-            "brief",
-            "short",
-            "life",
+            "dying",
             "time",
-            "vanish",
-            "forgotten"
+            "brief",
+            "mortal",
+            "passed",
+            "fleeting",
+            "short"
         ],
         "passages": [
             {
-                "text": "Don't live as if you were going to live ten thousand years. Death hangs over you. While you live, while it is in your power, be good.",
-                "source": "Book 4.17"
-            },
-            {
-                "text": "Remember how fast things pass by and are gone—those that are now, and those to come. Existence flows past us like a river... The infinity of past and future gapes before us—a chasm whose depths we cannot see.",
-                "source": "Book 5.23"
-            },
-            {
-                "text": "Human lives are brief and trivial. Yesterday a blob of semen; tomorrow embalming fluid, ash. To pass through this brief life as nature demands. To give it up without complaint.",
-                "source": "Book 4.48"
-            },
-            {
-                "text": "Alexander the Great and his mule driver both died and the same thing happened to both. They were absorbed alike into the life force of the world, or dissolved alike into atoms.",
-                "source": "Book 6.24"
+                "text": "Don’t look down on death, but welcome it. It too is one of the things required by nature.",
+                "source": "Meditations 9.3"
             },
             {
                 "text": "Think of yourself as dead. You have lived your life. Now take what’s left and live it properly.",
-                "source": "Book 7.56"
+                "source": "Meditations 7.56"
             },
             {
-                "text": "You’ve lived as a citizen in a great city. Five years or a hundred—what’s the difference? The laws make no distinction... So make your exit with grace—the same grace shown to you.",
-                "source": "Book 12.36"
+                "text": "Alexander the Great and his mule driver both died and the same thing happened to both.",
+                "source": "Meditations 6.24"
+            },
+            {
+                "text": "Existence flows past us like a river: the 'what' is in constant flux, the 'why' has a thousand variations. Nothing is stable.",
+                "source": "Meditations 5.23"
+            },
+            {
+                "text": "Matter. How tiny your share of it. Time. How brief and fleeting your allotment of it. Fate. How small a role you play in it.",
+                "source": "Meditations 5.24"
+            },
+            {
+                "text": "Keep in mind how fast things pass by and are gone—those that are now, and those to come.",
+                "source": "Meditations 5.23"
+            },
+            {
+                "text": "Soon you’ll be ashes, or bones. A mere name, at most—and even that is just a sound, an echo.",
+                "source": "Meditations 5.33"
+            },
+            {
+                "text": "Human life is very short. Before long all of us will be laid out side by side.",
+                "source": "Meditations 11.18"
+            },
+            {
+                "text": "The fraction of infinity, of that vast abyss of time, allotted to each of us. Absorbed in an instant into eternity.",
+                "source": "Meditations 12.32"
+            },
+            {
+                "text": "You’ve lived as a citizen in a great city. Five years or a hundred—what’s the difference? The laws make no distinction.",
+                "source": "Meditations 12.36"
+            }
+        ]
+    },
+    {
+        "theme": "social",
+        "keywords": [
+            "people",
+            "others",
+            "behave",
+            "treatment",
+            "community",
+            "kindness",
+            "neighbor",
+            "rude",
+            "insult"
+        ],
+        "passages": [
+            {
+                "text": "The best revenge is not to be like that.",
+                "source": "Meditations 6.6"
+            },
+            {
+                "text": "People exist for one another. You can instruct or endure them.",
+                "source": "Meditations 8.59"
+            },
+            {
+                "text": "When people injure you, ask yourself what good or harm they thought would come of it. If you understand that, you’ll feel sympathy rather than outrage or anger.",
+                "source": "Meditations 7.26"
+            },
+            {
+                "text": "If they’ve made a mistake, correct them gently and show them where they went wrong. If you can’t do that, then the blame lies with you. Or no one.",
+                "source": "Meditations 10.4"
+            },
+            {
+                "text": "To feel affection for people even when they make mistakes is uniquely human.",
+                "source": "Meditations 7.22"
+            },
+            {
+                "text": "When you run up against someone else’s shamelessness, ask yourself this: Is a world without shamelessness possible? No. Then don’t ask the impossible.",
+                "source": "Meditations 9.42"
+            },
+            {
+                "text": "As an antidote to unkindness nature gave us kindness. And other qualities to balance other flaws.",
+                "source": "Meditations 9.42"
+            },
+            {
+                "text": "Someone despises me. That’s their problem. Mine: not to do or say anything despicable.",
+                "source": "Meditations 11.13"
+            },
+            {
+                "text": "What injures the hive injures the bee.",
+                "source": "Meditations 6.54"
+            },
+            {
+                "text": "To move from one unselfish action to another with God in mind. Only there, delight and stillness.",
+                "source": "Meditations 6.7"
+            }
+        ]
+    },
+    {
+        "theme": "mind",
+        "keywords": [
+            "mind",
+            "soul",
+            "thoughts",
+            "inner",
+            "reason",
+            "intelligence",
+            "logos"
+        ],
+        "passages": [
+            {
+                "text": "The things you think about determine the quality of your mind. Your soul takes on the color of your thoughts.",
+                "source": "Meditations 5.16"
+            },
+            {
+                "text": "Dig deep; the water—goodness—is down there. And as long as you keep digging, it will keep bubbling up.",
+                "source": "Meditations 7.59"
+            },
+            {
+                "text": "The mind is that which is roused and directed by itself. It makes of itself what it chooses.",
+                "source": "Meditations 6.8"
+            },
+            {
+                "text": "Your three components: body, breath, mind. Two are yours in trust; to the third alone you have clear title.",
+                "source": "Meditations 12.3"
+            },
+            {
+                "text": "Mastery of reading and writing requires a master. Still more so life.",
+                "source": "Meditations 11.29"
+            },
+            {
+                "text": "Nowhere can man find a quieter or more untroubled retreat than in his own soul.",
+                "source": "Meditations 4.3"
+            },
+            {
+                "text": "Discard your misperceptions. Stop being jerked like a puppet. Limit yourself to the present.",
+                "source": "Meditations 7.29"
+            },
+            {
+                "text": "The mind is the ruler of the soul. It should remain unstirred by agitations of the flesh.",
+                "source": "Meditations 5.26"
+            },
+            {
+                "text": "Interrogate yourself, to find out what inhabits your so-called mind and what kind of soul you have now.",
+                "source": "Meditations 5.11"
+            },
+            {
+                "text": "Everything you’re trying to reach you could have right now, this moment. If you’d only let go of the past and entrust the future to Providence.",
+                "source": "Meditations 12.1"
             }
         ]
     },
@@ -102,173 +249,112 @@
         "keywords": [
             "nature",
             "world",
+            "cosmos",
             "universe",
-            "change",
-            "cycle",
-            "transform",
+            "connected",
+            "oneness",
             "whole"
         ],
         "passages": [
             {
-                "text": "Everything is born from change. The knowledge that there is nothing nature loves more than to alter what exists and make new things like it. All that exists is the seed of what will emerge from it.",
-                "source": "Book 4.36"
+                "text": "Everything is interwoven, and the web is holy; none of its parts are unconnected. They are composed harmoniously, and together they compose the world.",
+                "source": "Meditations 7.9"
             },
             {
-                "text": "Everything is brought about by nature, not by anything beyond it, or within it, or apart from it.",
-                "source": "Book 6.9"
+                "text": "Keep reminding yourself of the way things are connected, of their relatedness. All things are implicated in one another and in sympathy with each other.",
+                "source": "Meditations 6.38"
             },
             {
-                "text": "Everything derives from it—that universal mind—either as effect or consequence. The lion’s jaws, the poisonous substances, and every harmful thing—from thorns to mud... are by-products of the good and beautiful.",
-                "source": "Book 6.36"
+                "text": "Nature is pliable, obedient. And the logos that governs it has no reason to do evil. It knows no evil, does none, and causes harm to nothing.",
+                "source": "Meditations 6.1"
             },
             {
-                "text": "Frightened of change? But what can exist without it? What’s closer to nature’s heart? Can you take a hot bath and leave the firewood as it was? Eat food without transforming it?",
-                "source": "Book 7.18"
+                "text": "What happens to each of us is ordered. It furthers our destiny.",
+                "source": "Meditations 5.8"
             },
             {
-                "text": "Everything in flux. And you too will alter in the whirl and perish, and the world as well.",
-                "source": "Book 9.19"
+                "text": "All things derive from that universal mind—either as effect or consequence. The lion’s jaws, the poisonous substances, are by-products of the good and beautiful.",
+                "source": "Meditations 6.36"
+            },
+            {
+                "text": "Accept the things to which fate binds you, and love the people with whom fate brings you together, but do so with all your heart.",
+                "source": "Meditations 6.39"
             }
         ]
     },
     {
-        "theme": "social",
-        "keywords": [
-            "others",
-            "people",
-            "community",
-            "social",
-            "duty",
-            "help",
-            "others",
-            "wrongdoing",
-            "forgive",
-            "patience"
-        ],
-        "passages": [
-            {
-                "text": "People exist for one another. You can instruct or endure them.",
-                "source": "Book 8.59"
-            },
-            {
-                "text": "The main thing we were made for is to work with others.",
-                "source": "Book 7.55"
-            },
-            {
-                "text": "What injures the hive injures the bee.",
-                "source": "Book 6.54"
-            },
-            {
-                "text": "When people injure you, ask yourself what good or harm they thought would come of it. If you understand that, you’ll feel sympathy rather than outrage or anger. Your sense of good and evil may be the same as theirs.",
-                "source": "Book 7.26"
-            },
-            {
-                "text": "To feel affection for people even when they make mistakes is uniquely human. You can do it, if you simply recognize: that they’re human too, that they act out of ignorance, against their will.",
-                "source": "Book 7.22"
-            }
-        ]
-    },
-    {
-        "theme": "perception",
-        "keywords": [
-            "perception",
-            "see",
-            "view",
-            "appearance",
-            "imagination",
-            "truth"
-        ],
-        "passages": [
-            {
-                "text": "The world is nothing but change. Our life is only perception.",
-                "source": "Book 4.3"
-            },
-            {
-                "text": "Everything is what you judge it to be.",
-                "source": "Book 12.8"
-            },
-            {
-                "text": "Everything you see will soon alter and cease to exist. Think of how many changes you’ve already seen. The world is change. Life is opinion.",
-                "source": "Book 4.3"
-            },
-            {
-                "text": "If you are pained by any external thing, it is not this thing that disturbs you, but your own judgment about it. And it is in your power to wipe out this judgment now.",
-                "source": "Book 8.47"
-            },
-            {
-                "text": "Today I escaped from anxiety. Or no, I discarded it, because it was within me, in my own perceptions—not outside.",
-                "source": "Book 9.14"
-            }
-        ]
-    },
-    {
-        "theme": "integrity",
+        "theme": "character",
         "keywords": [
             "good",
-            "just",
-            "integrity",
-            "character",
             "virtue",
-            "straight",
-            "honest",
-            "truth"
+            "moral",
+            "just",
+            "behaving",
+            "worth",
+            "integrity"
         ],
         "passages": [
             {
-                "text": "Stop talking about what a good man should be and just be one.",
-                "source": "Book 10.16"
+                "text": "Waste no more time arguing about what a good man should be. Be one.",
+                "source": "Meditations 10.16"
             },
             {
-                "text": "Straight, not straightened.",
-                "source": "Book 7.12"
+                "text": "If it is not right, do not do it; if it is not true, do not say it.",
+                "source": "Meditations 12.17"
             },
             {
-                "text": "The only thing that isn’t worthless: to live this life out truthfully and rightly. And be patient with those who don’t.",
-                "source": "Book 6.47"
+                "text": "The core of a good man is to love only what happens, what was destined.",
+                "source": "Meditations 7.57"
             },
             {
-                "text": "If it’s not right, don’t do it. If it’s not true, don’t say it.",
-                "source": "Book 12.17"
+                "text": "Perfection of character: to live your last day, every day, without frenzy, or sloth, or pretense.",
+                "source": "Meditations 7.69"
             },
             {
-                "text": "The best revenge is not to be like that.",
-                "source": "Book 6.6"
+                "text": "True good fortune is what you make for yourself. Good fortune: good character, good intentions, and good actions.",
+                "source": "Meditations 5.37"
             },
             {
-                "text": "To live a good life: We have the potential for it. If we can learn to be indifferent to what makes no difference.",
-                "source": "Book 11.16"
+                "text": "Nothing is as encouraging as when virtues are visibly embodied in the people around us.",
+                "source": "Meditations 6.48"
             }
         ]
     },
     {
-        "theme": "criticism",
+        "theme": "adversity",
         "keywords": [
-            "faults",
-            "criticism",
-            "criticize",
-            "blame",
-            "insult",
-            "reproach",
-            "hatred",
-            "judgement",
-            "mistake"
+            "pain",
+            "suffer",
+            "hard",
+            "problem",
+            "obstacle",
+            "injury",
+            "hurt"
         ],
         "passages": [
             {
-                "text": "When you face someone’s insults, hatred, whatever … look at his soul. Get inside him. Look at what sort of person he is. You’ll find you don’t need to strain to impress him. But you do have to wish him well.",
-                "source": "Book 9.27"
+                "text": "Nothing happens to anyone that he can’t endure.",
+                "source": "Meditations 5.18"
             },
             {
-                "text": "When faced with people’s bad behavior, turn around and ask when you have acted like that. When you saw money as a good, or pleasure, or social position. Your anger will subside as soon as you recognize that they acted under compulsion.",
-                "source": "Book 10.30"
+                "text": "No one objects to what is useful to him. To be of use to others is natural. Then don’t object to what is useful to you—being of use.",
+                "source": "Meditations 7.74"
             },
             {
-                "text": "Does it make any difference to you if other people blame you for doing what’s right? It makes no difference.",
-                "source": "Book 10.13"
+                "text": "Either pain affects the body (which is the body’s problem) or it affects the soul. But the soul can choose not to be affected.",
+                "source": "Meditations 8.28"
             },
             {
-                "text": "If someone can prove me wrong and show me my mistake in any thought or action, I shall gladly change. I seek the truth, which never harmed anyone: the harm is to persist in one's own self-deception and ignorance.",
-                "source": "Book 6.21"
+                "text": "Stop perceiving the pain you imagine and you’ll remain completely unaffected.",
+                "source": "Meditations 8.40"
+            },
+            {
+                "text": "When you have to deal with someone, ask yourself: What does he mean by good and bad?",
+                "source": "Meditations 8.14"
+            },
+            {
+                "text": "Not a dancer but a wrestler: waiting, poised and dug in, for sudden assaults.",
+                "source": "Meditations 7.61"
             }
         ]
     }
