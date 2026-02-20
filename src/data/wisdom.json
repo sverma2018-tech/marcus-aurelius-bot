@@ -5,58 +5,95 @@
             "morning",
             "wake",
             "start",
-            "day"
+            "day",
+            "dawn"
         ],
         "passages": [
             {
-                "text": "When you wake up in the morning, tell yourself: The people I deal with today will be meddling, ungrateful, arrogant, dishonest, jealous, and surly. They are like this because they can’t tell good from evil. But I have seen the beauty of good, and the ugliness of evil, and have recognized that the wrongdoer has a nature related to my own.",
+                "text": "When you wake up in the morning, tell yourself: The people I deal with today will be meddling, ungrateful, arrogant, dishonest, jealous, and surly... I have seen the beauty of good, and the ugliness of evil, and have recognized that the wrongdoer has a nature related to my own.",
                 "source": "Book 2.1"
+            },
+            {
+                "text": "At dawn, when you have trouble getting out of bed, tell yourself: 'I have to go to work—as a human being. What do I have to complain of, if I’m going to do what I was born for—the things I was brought into the world to do? Or is this what I was created for? To huddle under the blankets and stay warm?'",
+                "source": "Book 5.1"
+            },
+            {
+                "text": "When you wake up, ask yourself: Does it make any difference to you if other people blame you for doing what’s right? It makes no difference.",
+                "source": "Book 10.13"
             }
         ]
     },
     {
-        "theme": "mind",
+        "theme": "control",
         "keywords": [
-            "mind",
-            "intelligence",
-            "spirit",
-            "reason",
-            "thought"
+            "control",
+            "choice",
+            "power",
+            "harm",
+            "hurt",
+            "judgment",
+            "opinion"
         ],
         "passages": [
             {
-                "text": "Whatever this is that I am, it is flesh and a little spirit and an intelligence. Think of it this way: You are an old man. Stop allowing your mind to be a slave, to be jerked about by selfish impulses, to kick against fate and the present, and to mistrust the future.",
-                "source": "Book 2.2"
+                "text": "You have power over your mind—not outside events. Realize this, and you will find strength.",
+                "source": "Book 4.3"
             },
             {
-                "text": "Your ability to control your thoughts—treat it with respect. It’s all that protects your mind from false perceptions—false to your nature, and that of all rational beings.",
-                "source": "Book 3.9"
+                "text": "Choose not to be harmed—and you won’t feel harmed. Don’t feel harmed—and you haven’t been.",
+                "source": "Book 4.7"
+            },
+            {
+                "text": "Everything you’re trying to reach—by taking the long way round—you could have right now, this moment. If you’d only stop thwarting your own attempts. If you’d only let go of the past, entrust the future to Providence, and guide the present toward reverence and justice.",
+                "source": "Book 12.1"
+            },
+            {
+                "text": "The mind is the ruler of the soul. It should remain unstirred by agitations of the flesh—gentle and violent ones alike. Not mingling with them, but fencing itself off and keeping those feelings in their place.",
+                "source": "Book 5.26"
+            },
+            {
+                "text": "If it’s in your control, why do you do it? If it’s in someone else’s, then who are you blaming? Atoms? The gods? Stupid either way. Blame no one.",
+                "source": "Book 8.17"
             }
         ]
     },
     {
-        "theme": "time",
+        "theme": "mortality",
         "keywords": [
-            "time",
-            "short",
-            "moment",
-            "now",
-            "present",
+            "death",
+            "die",
+            "mortal",
             "brief",
-            "life"
+            "short",
+            "life",
+            "time",
+            "vanish",
+            "forgotten"
         ],
         "passages": [
             {
-                "text": "Remember how long you’ve been putting this off, how many extensions the gods gave you, and you didn’t use them. At some point you have to recognize what world it is that you belong to; what power rules it and from what source you spring; that there is a limit to the time assigned you.",
-                "source": "Book 2.4"
+                "text": "Don't live as if you were going to live ten thousand years. Death hangs over you. While you live, while it is in your power, be good.",
+                "source": "Book 4.17"
             },
             {
-                "text": "Each of us lives only now, this brief instant. The rest has been lived already, or is impossible to see. The span we live is small—small as the corner of the earth in which we live it.",
-                "source": "Book 3.10"
+                "text": "Remember how fast things pass by and are gone—those that are now, and those to come. Existence flows past us like a river... The infinity of past and future gapes before us—a chasm whose depths we cannot see.",
+                "source": "Book 5.23"
             },
             {
-                "text": "Even if you’re going to live three thousand more years, or ten times that, remember: you cannot lose another life than the one you’re living now, or live another one than the one you’re losing.",
-                "source": "Book 2.14"
+                "text": "Human lives are brief and trivial. Yesterday a blob of semen; tomorrow embalming fluid, ash. To pass through this brief life as nature demands. To give it up without complaint.",
+                "source": "Book 4.48"
+            },
+            {
+                "text": "Alexander the Great and his mule driver both died and the same thing happened to both. They were absorbed alike into the life force of the world, or dissolved alike into atoms.",
+                "source": "Book 6.24"
+            },
+            {
+                "text": "Think of yourself as dead. You have lived your life. Now take what’s left and live it properly.",
+                "source": "Book 7.56"
+            },
+            {
+                "text": "You’ve lived as a citizen in a great city. Five years or a hundred—what’s the difference? The laws make no distinction... So make your exit with grace—the same grace shown to you.",
+                "source": "Book 12.36"
             }
         ]
     },
@@ -65,81 +102,141 @@
         "keywords": [
             "nature",
             "world",
-            "providence",
-            "fate",
-            "god",
-            "gods",
-            "change"
+            "universe",
+            "change",
+            "cycle",
+            "transform",
+            "whole"
         ],
         "passages": [
             {
-                "text": "What is divine is full of Providence. Even chance is not divorced from nature, from the inweaving and enfolding of things governed by Providence. Everything proceeds from it.",
-                "source": "Book 2.3"
+                "text": "Everything is born from change. The knowledge that there is nothing nature loves more than to alter what exists and make new things like it. All that exists is the seed of what will emerge from it.",
+                "source": "Book 4.36"
             },
             {
-                "text": "Wait for death in a cheerful spirit, as nothing but the dissolution of the elements from which each living thing is composed. If it doesn’t hurt the individual elements to change continually into one another, why are people afraid of all of them changing and separating? It’s a natural thing. And nothing natural is evil.",
-                "source": "Book 2.17"
+                "text": "Everything is brought about by nature, not by anything beyond it, or within it, or apart from it.",
+                "source": "Book 6.9"
+            },
+            {
+                "text": "Everything derives from it—that universal mind—either as effect or consequence. The lion’s jaws, the poisonous substances, and every harmful thing—from thorns to mud... are by-products of the good and beautiful.",
+                "source": "Book 6.36"
+            },
+            {
+                "text": "Frightened of change? But what can exist without it? What’s closer to nature’s heart? Can you take a hot bath and leave the firewood as it was? Eat food without transforming it?",
+                "source": "Book 7.18"
+            },
+            {
+                "text": "Everything in flux. And you too will alter in the whirl and perish, and the world as well.",
+                "source": "Book 9.19"
             }
         ]
     },
     {
-        "theme": "duty",
+        "theme": "social",
         "keywords": [
+            "others",
+            "people",
+            "community",
+            "social",
             "duty",
-            "work",
-            "purpose",
-            "job",
-            "citizen",
-            "roman",
-            "social"
+            "help",
+            "others",
+            "wrongdoing",
+            "forgive",
+            "patience"
         ],
         "passages": [
             {
-                "text": "Concentate every minute like a Roman—like a man—on doing what’s in front of you with precise and genuine seriousness, tenderly, willingly, with justice. And on freeing yourself from all other distractions.",
-                "source": "Book 2.5"
+                "text": "People exist for one another. You can instruct or endure them.",
+                "source": "Book 8.59"
             },
             {
-                "text": "We were born to work together like feet, hands, and eyes, like the two rows of teeth, upper and lower. To obstruct each other is unnatural. To feel anger at someone, to turn your back on him: these are obstructions.",
-                "source": "Book 2.1"
+                "text": "The main thing we were made for is to work with others.",
+                "source": "Book 7.55"
+            },
+            {
+                "text": "What injures the hive injures the bee.",
+                "source": "Book 6.54"
+            },
+            {
+                "text": "When people injure you, ask yourself what good or harm they thought would come of it. If you understand that, you’ll feel sympathy rather than outrage or anger. Your sense of good and evil may be the same as theirs.",
+                "source": "Book 7.26"
+            },
+            {
+                "text": "To feel affection for people even when they make mistakes is uniquely human. You can do it, if you simply recognize: that they’re human too, that they act out of ignorance, against their will.",
+                "source": "Book 7.22"
             }
         ]
     },
     {
-        "theme": "control",
+        "theme": "perception",
         "keywords": [
-            "control",
-            "power",
-            "external",
-            "soul",
-            "happiness",
-            "others"
+            "perception",
+            "see",
+            "view",
+            "appearance",
+            "imagination",
+            "truth"
         ],
         "passages": [
             {
-                "text": "Ignore what goes on in other people’s souls—no one ever came to grief that way. But if you won’t keep track of what your own soul’s doing, how can you not be unhappy?",
-                "source": "Book 2.8"
+                "text": "The world is nothing but change. Our life is only perception.",
+                "source": "Book 4.3"
             },
             {
-                "text": "Stopping the pursuit of external happiness. Everyone gets one life. Yours is almost used up, and instead of treating yourself with respect, you have entrusted your own happiness to the souls of others.",
-                "source": "Book 2.6"
+                "text": "Everything is what you judge it to be.",
+                "source": "Book 12.8"
+            },
+            {
+                "text": "Everything you see will soon alter and cease to exist. Think of how many changes you’ve already seen. The world is change. Life is opinion.",
+                "source": "Book 4.3"
+            },
+            {
+                "text": "If you are pained by any external thing, it is not this thing that disturbs you, but your own judgment about it. And it is in your power to wipe out this judgment now.",
+                "source": "Book 8.47"
+            },
+            {
+                "text": "Today I escaped from anxiety. Or no, I discarded it, because it was within me, in my own perceptions—not outside.",
+                "source": "Book 9.14"
             }
         ]
     },
     {
-        "theme": "virtue",
+        "theme": "integrity",
         "keywords": [
-            "virtue",
             "good",
-            "better",
-            "justice",
-            "honesty",
-            "self-control",
-            "courage"
+            "just",
+            "integrity",
+            "character",
+            "virtue",
+            "straight",
+            "honest",
+            "truth"
         ],
         "passages": [
             {
-                "text": "If you come across anything better than justice, honesty, self-control, courage—than a mind satisfied that it has succeeded in enabling you to act rationally, and satisfied to accept what’s beyond its control—if you find anything better than that, embrace it without reservations.",
-                "source": "Book 3.6"
+                "text": "Stop talking about what a good man should be and just be one.",
+                "source": "Book 10.16"
+            },
+            {
+                "text": "Straight, not straightened.",
+                "source": "Book 7.12"
+            },
+            {
+                "text": "The only thing that isn’t worthless: to live this life out truthfully and rightly. And be patient with those who don’t.",
+                "source": "Book 6.47"
+            },
+            {
+                "text": "If it’s not right, don’t do it. If it’s not true, don’t say it.",
+                "source": "Book 12.17"
+            },
+            {
+                "text": "The best revenge is not to be like that.",
+                "source": "Book 6.6"
+            },
+            {
+                "text": "To live a good life: We have the potential for it. If we can learn to be indifferent to what makes no difference.",
+                "source": "Book 11.16"
             }
         ]
     }
