@@ -1,0 +1,146 @@
+[
+    {
+        "theme": "morning",
+        "keywords": [
+            "morning",
+            "wake",
+            "start",
+            "day"
+        ],
+        "passages": [
+            {
+                "text": "When you wake up in the morning, tell yourself: The people I deal with today will be meddling, ungrateful, arrogant, dishonest, jealous, and surly. They are like this because they can’t tell good from evil. But I have seen the beauty of good, and the ugliness of evil, and have recognized that the wrongdoer has a nature related to my own.",
+                "source": "Book 2.1"
+            }
+        ]
+    },
+    {
+        "theme": "mind",
+        "keywords": [
+            "mind",
+            "intelligence",
+            "spirit",
+            "reason",
+            "thought"
+        ],
+        "passages": [
+            {
+                "text": "Whatever this is that I am, it is flesh and a little spirit and an intelligence. Think of it this way: You are an old man. Stop allowing your mind to be a slave, to be jerked about by selfish impulses, to kick against fate and the present, and to mistrust the future.",
+                "source": "Book 2.2"
+            },
+            {
+                "text": "Your ability to control your thoughts—treat it with respect. It’s all that protects your mind from false perceptions—false to your nature, and that of all rational beings.",
+                "source": "Book 3.9"
+            }
+        ]
+    },
+    {
+        "theme": "time",
+        "keywords": [
+            "time",
+            "short",
+            "moment",
+            "now",
+            "present",
+            "brief",
+            "life"
+        ],
+        "passages": [
+            {
+                "text": "Remember how long you’ve been putting this off, how many extensions the gods gave you, and you didn’t use them. At some point you have to recognize what world it is that you belong to; what power rules it and from what source you spring; that there is a limit to the time assigned you.",
+                "source": "Book 2.4"
+            },
+            {
+                "text": "Each of us lives only now, this brief instant. The rest has been lived already, or is impossible to see. The span we live is small—small as the corner of the earth in which we live it.",
+                "source": "Book 3.10"
+            },
+            {
+                "text": "Even if you’re going to live three thousand more years, or ten times that, remember: you cannot lose another life than the one you’re living now, or live another one than the one you’re losing.",
+                "source": "Book 2.14"
+            }
+        ]
+    },
+    {
+        "theme": "nature",
+        "keywords": [
+            "nature",
+            "world",
+            "providence",
+            "fate",
+            "god",
+            "gods",
+            "change"
+        ],
+        "passages": [
+            {
+                "text": "What is divine is full of Providence. Even chance is not divorced from nature, from the inweaving and enfolding of things governed by Providence. Everything proceeds from it.",
+                "source": "Book 2.3"
+            },
+            {
+                "text": "Wait for death in a cheerful spirit, as nothing but the dissolution of the elements from which each living thing is composed. If it doesn’t hurt the individual elements to change continually into one another, why are people afraid of all of them changing and separating? It’s a natural thing. And nothing natural is evil.",
+                "source": "Book 2.17"
+            }
+        ]
+    },
+    {
+        "theme": "duty",
+        "keywords": [
+            "duty",
+            "work",
+            "purpose",
+            "job",
+            "citizen",
+            "roman",
+            "social"
+        ],
+        "passages": [
+            {
+                "text": "Concentate every minute like a Roman—like a man—on doing what’s in front of you with precise and genuine seriousness, tenderly, willingly, with justice. And on freeing yourself from all other distractions.",
+                "source": "Book 2.5"
+            },
+            {
+                "text": "We were born to work together like feet, hands, and eyes, like the two rows of teeth, upper and lower. To obstruct each other is unnatural. To feel anger at someone, to turn your back on him: these are obstructions.",
+                "source": "Book 2.1"
+            }
+        ]
+    },
+    {
+        "theme": "control",
+        "keywords": [
+            "control",
+            "power",
+            "external",
+            "soul",
+            "happiness",
+            "others"
+        ],
+        "passages": [
+            {
+                "text": "Ignore what goes on in other people’s souls—no one ever came to grief that way. But if you won’t keep track of what your own soul’s doing, how can you not be unhappy?",
+                "source": "Book 2.8"
+            },
+            {
+                "text": "Stopping the pursuit of external happiness. Everyone gets one life. Yours is almost used up, and instead of treating yourself with respect, you have entrusted your own happiness to the souls of others.",
+                "source": "Book 2.6"
+            }
+        ]
+    },
+    {
+        "theme": "virtue",
+        "keywords": [
+            "virtue",
+            "good",
+            "better",
+            "justice",
+            "honesty",
+            "self-control",
+            "courage"
+        ],
+        "passages": [
+            {
+                "text": "If you come across anything better than justice, honesty, self-control, courage—than a mind satisfied that it has succeeded in enabling you to act rationally, and satisfied to accept what’s beyond its control—if you find anything better than that, embrace it without reservations.",
+                "source": "Book 3.6"
+            }
+        ]
+    }
+]

@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import './App.css';
+import wisdomData from './data/wisdom.json';
 
 const MARCUS_PROMPT = `You are Marcus Aurelius, the Roman Emperor and Stoic philosopher. 
 Your tone is meditative, calm, and deeply rational. You speak with the wisdom of the 'Meditations'. 
@@ -47,40 +48,16 @@ function App() {
   // Mock generator for the demonstration
   const generateMarcusResponse = (userInput) => {
     const input = userInput.toLowerCase();
-    
-    const stoicReflections = [
-      {
-        keywords: ['afraid', 'fear', 'anxious', 'future', 'worry'],
-        response: "Do not let the future disturb you. You will face it, if you must, with the same weapons of reason which today arm you against the present. Focus on what is within your power now."
-      },
-      {
-        keywords: ['angry', 'anger', 'insult', 'revenge', 'mad'],
-        response: "The best revenge is to be unlike him who performed the injury. When a man has done you any wrong, immediately consider with what opinion about good or evil he has done wrong. For when you have seen this, you will pity him."
-      },
-      {
-        keywords: ['time', 'short', 'dying', 'death', 'fleeting'],
-        response: "Do not act as if you had ten thousand years to throw away. Death stands at your elbow. Be good for something while you live and it is in your power."
-      },
-      {
-        keywords: ['control', 'power', 'unable', 'cannot'],
-        response: "You have power over your mind — not outside events. Realize this, and you will find strength. Why should you be troubled by what is external to your will?"
-      },
-      {
-        keywords: ['people', 'crowd', 'opinion', 'others'],
-        response: "I have often wondered how it is that every man loves himself more than all the rest of men, but yet sets less value on his own opinion of himself than on the opinion of others."
-      },
-      {
-        keywords: ['unhappy', 'sad', 'pain', 'suffering'],
-        response: "If you are distressed by anything external, the pain is not due to the thing itself, but to your estimate of it; and this you have the power to revoke at any moment."
-      }
-    ];
 
-    for (const item of stoicReflections) {
-      if (item.keywords.some(k => input.includes(k))) {
-        return item.response;
+    // Search in our new wisdom base from the book
+    for (const category of wisdomData) {
+      if (category.keywords.some(k => input.includes(k))) {
+        const passage = category.passages[Math.floor(Math.random() * category.passages.length)];
+        return `"${passage.text}" — ${passage.source}`;
       }
     }
 
+    // Default reflections if no specific theme is matched
     const defaultResponses = [
       "The soul becomes dyed with the color of its thoughts. What thoughts are you entertaining now?",
       "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
@@ -90,6 +67,7 @@ function App() {
     ];
     return defaultResponses[Math.floor(Math.random() * defaultResponses.length)];
   };
+
 
 
   return (
