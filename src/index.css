@@ -1,18 +1,18 @@
 @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:wght@300;400;500;600&display=swap');
 
 :root {
-  --color-bg: #121212;
-  --color-surface: #1A1A1A;
-  --color-primary: #E0E0DB;
-  --color-secondary: #A0A090;
-  --color-accent: #C5A059;
-  --color-accent-soft: rgba(197, 160, 89, 0.2);
-  --color-border: rgba(255, 255, 255, 0.1);
+  --color-bg: #0D0D0D;
+  --color-surface: #151515;
+  --color-primary: #F5F5F0;
+  --color-secondary: #C0C0B0;
+  --color-accent: #DAA520;
+  --color-accent-soft: rgba(218, 165, 32, 0.15);
+  --color-border: rgba(255, 255, 255, 0.15);
 
   --font-serif: "EB Garamond", serif;
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
 
   --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-  --glass-bg: rgba(26, 26, 26, 0.6);
-  --glass-blur: blur(12px);
+  --glass-bg: rgba(21, 21, 21, 0.85);
+  --glass-blur: blur(16px);
 }
