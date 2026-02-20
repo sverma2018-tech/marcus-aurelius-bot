@@ -239,5 +239,37 @@
                 "source": "Book 11.16"
             }
         ]
+    },
+    {
+        "theme": "criticism",
+        "keywords": [
+            "faults",
+            "criticism",
+            "criticize",
+            "blame",
+            "insult",
+            "reproach",
+            "hatred",
+            "judgement",
+            "mistake"
+        ],
+        "passages": [
+            {
+                "text": "When you face someone’s insults, hatred, whatever … look at his soul. Get inside him. Look at what sort of person he is. You’ll find you don’t need to strain to impress him. But you do have to wish him well.",
+                "source": "Book 9.27"
+            },
+            {
+                "text": "When faced with people’s bad behavior, turn around and ask when you have acted like that. When you saw money as a good, or pleasure, or social position. Your anger will subside as soon as you recognize that they acted under compulsion.",
+                "source": "Book 10.30"
+            },
+            {
+                "text": "Does it make any difference to you if other people blame you for doing what’s right? It makes no difference.",
+                "source": "Book 10.13"
+            },
+            {
+                "text": "If someone can prove me wrong and show me my mistake in any thought or action, I shall gladly change. I seek the truth, which never harmed anyone: the harm is to persist in one's own self-deception and ignorance.",
+                "source": "Book 6.21"
+            }
+        ]
     }
 ]
